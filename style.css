@@ -1,0 +1,10 @@
+body{font-family:Segoe UI,Arial,sans-serif;color:#1d2a44;line-height:1.6;margin:0;background:#f3f6fb}
+header{background:#142850;color:#fff;padding:24px 8%}
+header h1{margin:0;font-size:28px}
+nav{background:#0b5cff;padding:10px 8%}
+nav a{color:#fff;margin-right:22px;text-decoration:none;font-weight:600}
+main{max-width:860px;margin:30px auto;background:#fff;padding:30px 40px;border-radius:12px}
+h2{color:#142850;margin-top:28px}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #d7deeb;padding:8px;text-align:left}
+footer{text-align:center;color:#5a626e;font-size:13px;padding:20px}
